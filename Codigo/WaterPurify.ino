@@ -11,7 +11,7 @@ float LIMITE = 950; // Coloque o limite que voce quer atingir em ppm, o sensor l
 float INTERVALO = 1000; // Coloque o intervalo de atualizacao do arduino em milisegundos
 
 // PINOS DO ARDUINO
-#define TdsSensorPin A1; // Pino do Sensor
+#define TdsSensorPin A1 // Pino do Sensor
 const int RelePin = 9; // Pino do Modulo Rele
 
 
@@ -49,7 +49,7 @@ int ChecarLimite() {
 }
 
 void TempodeEstabilidade(){
-    while (tdsValue > LIMITE * 0,70){ // Se o limite = 950, entao so permite ligar de novo quando tiver abaixo de 665
+    while (tdsValue > LIMITE * 0.70){ // Se o limite = 950, entao so permite ligar de novo quando tiver abaixo de 665
         delay(INTERVALO * 10);
         LeitorCondutividadePPM();
     }
